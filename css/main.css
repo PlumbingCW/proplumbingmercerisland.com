@@ -88,7 +88,7 @@ html{overflow-x:clip}
 .microtrust li:before{content:"\2713\00a0";color:var(--lime);font-weight:700}
 .crumb{color:#CFE8DB;font-size:13.5px;margin-bottom:14px}
 .crumb a{color:#fff}
-.hero p a{color:#fff;text-decoration:underline}
+.hero p a,.pagehead p a{color:#fff;text-decoration:underline}
 .chips,.zips{display:flex;gap:9px;margin-top:16px;flex-wrap:wrap;list-style:none;padding:0}
 .chip,.zip-chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:13px;font-weight:600;padding:6px 14px;border-radius:100px}
 .chip:before{content:"\2713\00a0";color:var(--lime)}
